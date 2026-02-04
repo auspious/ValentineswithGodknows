@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ValentinesWithGoddy - Commission a memory, not just a gift. Premium bespoke Valentine's gifts including luxury teddy bears, hand-tied bouquets, artisanal chocolates, and custom magic cups.">
+    <meta name="keywords" content="Valentine's gifts, luxury teddy bears, premium flowers, bespoke gifts, romantic gifts">
+    <title>ValentinesWithGoddy | Commission a Memory</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%238B1E3F' d='M50 88.5c-1.2 0-2.4-.4-3.4-1.2C44.3 85.4 10 56.8 10 35.5 10 21.4 21.4 10 35.5 10c7.8 0 14.7 3.5 19.5 9 4.8-5.5 11.7-9 19.5-9C88.6 10 100 21.4 100 35.5c0 21.3-34.3 49.9-36.6 51.8-1 .8-2.2 1.2-3.4 1.2z'/%3E%3C/svg%3E">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Floating Petals Background -->
+    <div class="floating-petals" id="petals"></div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <a href="#" class="logo">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                        </svg>
+                    </div>
+                    <span class="logo-text">Valentines<span>WithGoddy</span></span>
+                </a>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#boutique">Teddy Boutique</a></li>
+                    <li><a href="#collection">Collection</a></li>
+                    <li><a href="#concierge">Golden Box</a></li>
+                    <li><a href="#contact" class="btn btn-primary">Contact Goddy</a></li>
+                </ul>
+                
+                <div class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-badge gold-sparkle">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                </svg>
+                Premium Bespoke Gifting
+            </div>
+            <h1>Commission a <em>Memory</em>,<br>Not Just a Gift</h1>
+            <p class="hero-subtitle">"Tell us what they love, and Goddy will package the magic."</p>
+            <div class="hero-cta">
+                <a href="#concierge" class="btn btn-gold">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/>
+                    </svg>
+                    Curate Your Heart
+                </a>
+                <a href="#boutique" class="btn btn-secondary">Explore Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teddy Boutique Section -->
+    <section class="section teddy-section" id="boutique">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>The Teddy Boutique</h2>
+                <div class="section-divider">
+                    <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                </div>
+                <p class="text-serif" style="font-size: 1.3rem; font-style: italic; color: var(--velvet-red);">Select the Scale of Your Affection</p>
+            </div>
+
+            <!-- Size Selector -->
+            <div class="size-selector reveal">
+                <div class="size-option active" data-size="petite">
+                    <h4>Petite</h4>
+                    <span>20-30cm</span>
+                    <p style="font-size: 0.75rem; margin-top: 0.5rem;">Accompanying a bouquet</p>
+                </div>
+                <div class="size-option" data-size="classic">
+                    <h4>Classic</h4>
+                    <span>40-60cm</span>
+                    <p style="font-size: 0.75rem; margin-top: 0.5rem;">The perfect cuddle size</p>
+                </div>
+                <div class="size-option" data-size="statement">
+                    <h4>Statement</h4>
+                    <span>80-120cm</span>
+                    <p style="font-size: 0.75rem; margin-top: 0.5rem;">A grand surprise</p>
+                </div>
+                <div class="size-option" data-size="monumental">
+                    <h4>Monumental</h4>
+                    <span>150cm+</span>
+                    <p style="font-size: 0.75rem; margin-top: 0.5rem;">The ultimate gesture</p>
+                </div>
+            </div>
+
+            <!-- Teddy Showcase -->
+            <div class="teddy-showcase" id="teddyShowcase">
+                <!-- Petite Teddy -->
+                <div class="product-card reveal" data-category="petite">
+                    <div class="product-card-image">
+                        <img src="images/teddy-petite.png" alt="Petite Luxury Plush Bear">
+                        <span class="product-badge">Petite</span>
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Cherub Companion</h3>
+                        <p>A delicate 25cm cream plush bear with velvet red ribbon and gold heart charm. Perfect to accompany a flower bouquet.</p>
+                        <div class="product-price">$35 <span>USD</span></div>
+                        <div class="product-actions">
+                            <button class="btn btn-whatsapp" onclick="orderProduct('Cherub Companion - Petite Teddy', 35)">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                                Order Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Classic Teddy -->
+                <div class="product-card reveal" data-category="classic">
+                    <div class="product-card-image">
+                        <img src="images/teddy-classic.png" alt="Classic Luxury Plush Bear">
+                        <span class="product-badge">Most Popular</span>
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Eternal Embrace</h3>
+                        <p>A luxurious 50cm champagne teddy with velvet bow tie and matching heart pillow. The quintessential cuddle companion.</p>
+                        <div class="product-price">$75 <span>USD</span></div>
+                        <div class="product-actions">
+                            <button class="btn btn-whatsapp" onclick="orderProduct('Eternal Embrace - Classic Teddy', 75)">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                                Order Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Statement Teddy -->
+                <div class="product-card reveal" data-category="statement">
+                    <div class="product-card-image">
+                        <img src="images/teddy-statement.png" alt="Statement Luxury Plush Bear">
+                        <span class="product-badge">Statement</span>
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Royal Devotion</h3>
+                        <p>A magnificent 100cm cream bear with embroidered heart and golden crown. Makes an unforgettable grand entrance.</p>
+                        <div class="product-price">$150 <span>USD</span></div>
+                        <div class="product-actions">
+                            <button class="btn btn-whatsapp" onclick="orderProduct('Royal Devotion - Statement Teddy', 150)">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                                Order Now
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center reveal" style="margin-top: var(--space-xl);">
+                <p class="text-serif" style="font-size: 1.1rem; font-style: italic; color: var(--charcoal-light);">Looking for a Monumental 150cm+ bear? Contact Goddy for a bespoke commission.</p>
+                <a href="#concierge" class="btn btn-gold" style="margin-top: var(--space-md);">Request Bespoke Size</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Curated Collection Section -->
+    <section class="section" id="collection">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>The Curated Collection</h2>
+                <div class="section-divider">
+                    <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                </div>
+                <p>Handpicked treasures for your beloved. Every piece tells a story of love.</p>
+            </div>
+
+            <div class="collection-grid">
+                <!-- Flower Bouquet -->
+                <div class="product-card reveal">
+                    <div class="product-card-image">
+                        <img src="images/bouquet.png" alt="Luxury Hand-tied Bouquet">
+                        <span class="product-badge">Bestseller</span>
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Eternal Bloom</h3>
+                        <p>Hand-tied bouquet of premium red roses and white peonies, wrapped in gold-accented cream paper.</p>
+                        <div class="product-price">$85 <span>USD</span></div>
+                        <div class="product-actions">
+                            <button class="btn btn-whatsapp" onclick="orderProduct('Eternal Bloom - Luxury Bouquet', 85)">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                                Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Single Rose -->
+                <div class="product-card reveal">
+                    <div class="product-card-image">
+                        <img src="images/single-rose.png" alt="Single Long-Stem Rose">
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Solo Devotion</h3>
+                        <p>A single long-stem red rose with dewdrops, wrapped in cream tissue with a golden wax seal.</p>
+                        <div class="product-price">$25 <span>USD</span></div>
+                        <div class="product-actions">
+                            <button class="btn btn-whatsapp" onclick="orderProduct('Solo Devotion - Single Rose', 25)">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                                Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Magic Cup -->
+                <div class="product-card reveal">
+                    <div class="product-card-image">
+                        <img src="images/magic-cup.png" alt="Magic Color-Changing Cup">
+                        <span class="product-badge">Magical</span>
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Revelation Mug</h3>
+                        <p>Custom ceramic magic mug that reveals your special message or photo when filled with hot liquid.</p>
+                        <div class="product-price">$30 <span>USD</span></div>
+                        <div class="product-actions">
+                            <button class="btn btn-whatsapp" onclick="orderProduct('Revelation Mug - Magic Cup', 30)">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                                Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chocolates -->
+                <div class="product-card reveal">
+                    <div class="product-card-image">
+                        <img src="images/chocolates.png" alt="Artisanal Chocolate Box">
+                        <span class="product-badge">Indulgence</span>
+                    </div>
+                    <div class="product-card-content">
+                        <h3>Golden Indulgence</h3>
+                        <p>Artisanal chocolate collection with gold leaf truffles, rose bonbons, and heart-shaped pralines.</p>
+                        <div class="product-price">$55 <span>USD</span></div>
+                        <div class="product-actions">
+                            <button class="btn btn-whatsapp" onclick="orderProduct('Golden Indulgence - Chocolate Box', 55)">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                                </svg>
+                                Order
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Concierge Packaging Section (The Golden Box) -->
+    <section class="section concierge-section" id="concierge">
+        <div class="container">
+            <div class="concierge-content">
+                <div class="concierge-text reveal">
+                    <h2>Curate Your Heart</h2>
+                    <p>Don't just buy a gift — commission a memory. Tell Goddy about your beloved's personality, their dreams, their little joys, and we'll craft a bespoke gift package that speaks directly to their soul.</p>
+                    <p style="font-size: 0.95rem; opacity: 0.8; margin-top: var(--space-sm);">
+                        <strong>The Golden Box Experience:</strong> Your custom-curated package arrives in our signature cream and gold gift box with velvet red interior, sealed with a golden wax stamp.
+                    </p>
+                    <div class="concierge-image" style="margin-top: var(--space-lg);">
+                        <img src="images/golden-box.png" alt="The Golden Box - Premium Gift Packaging">
+                    </div>
+                </div>
+                
+                <div class="curate-form reveal" id="curateForm">
+                    <h3>Tell Us About Them</h3>
+                    
+                    <!-- Progress Dots -->
+                    <div class="form-progress">
+                        <span class="progress-dot active" data-step="1"></span>
+                        <span class="progress-dot" data-step="2"></span>
+                        <span class="progress-dot" data-step="3"></span>
+                    </div>
+                    
+                    <!-- Step 1: Basic Info -->
+                    <div class="form-step active" data-step="1">
+                        <div class="form-group">
+                            <label for="recipientName">Their Name</label>
+                            <input type="text" id="recipientName" placeholder="Who is this magical gift for?">
+                        </div>
+                        <div class="form-group">
+                            <label for="relationship">Your Relationship</label>
+                            <select id="relationship">
+                                <option value="">Select...</option>
+                                <option value="partner">Partner / Spouse</option>
+                                <option value="girlfriend">Girlfriend</option>
+                                <option value="boyfriend">Boyfriend</option>
+                                <option value="crush">Secret Crush</option>
+                                <option value="friend">Best Friend</option>
+                                <option value="family">Family Member</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="budget">Budget Range (USD)</label>
+                            <select id="budget">
+                                <option value="">Select your budget...</option>
+                                <option value="50-100">$50 - $100</option>
+                                <option value="100-200">$100 - $200</option>
+                                <option value="200-500">$200 - $500</option>
+                                <option value="500+">$500+ (The Grand Gesture)</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2: Mood Selection -->
+                    <div class="form-step" data-step="2">
+                        <div class="form-group">
+                            <label>Select the Mood (choose all that apply)</label>
+                            <div class="mood-checklist">
+                                <div class="mood-option">
+                                    <input type="checkbox" id="moodRomantic" value="Romantic">
+                                    <label for="moodRomantic">💕 Romantic</label>
+                                </div>
+                                <div class="mood-option">
+                                    <input type="checkbox" id="moodPlayful" value="Playful">
+                                    <label for="moodPlayful">🎈 Playful</label>
+                                </div>
+                                <div class="mood-option">
+                                    <input type="checkbox" id="moodElegant" value="Elegant">
+                                    <label for="moodElegant">✨ Elegant</label>
+                                </div>
+                                <div class="mood-option">
+                                    <input type="checkbox" id="moodCozy" value="Cozy">
+                                    <label for="moodCozy">🧸 Cozy</label>
+                                </div>
+                                <div class="mood-option">
+                                    <input type="checkbox" id="moodLuxurious" value="Luxurious">
+                                    <label for="moodLuxurious">👑 Luxurious</label>
+                                </div>
+                                <div class="mood-option">
+                                    <input type="checkbox" id="moodSentimental" value="Sentimental">
+                                    <label for="moodSentimental">💝 Sentimental</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3: Custom Message -->
+                    <div class="form-step" data-step="3">
+                        <div class="form-group">
+                            <label for="personality">Describe Their Personality & Interests</label>
+                            <textarea id="personality" placeholder="What makes them smile? What are their hobbies? What colors do they love? Any allergies? Tell us everything..."></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="giftMessage">Your Gift Card Message</label>
+                            <textarea id="giftMessage" placeholder="Write a heartfelt message to include with your gift..." rows="4"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label for="senderName">Your Name</label>
+                            <input type="text" id="senderName" placeholder="How should we sign the card?">
+                        </div>
+                    </div>
+                    
+                    <!-- Navigation -->
+                    <div class="form-nav">
+                        <button type="button" class="btn btn-secondary" id="prevStep" style="display: none;">
+                            ← Previous
+                        </button>
+                        <button type="button" class="btn btn-gold" id="nextStep">
+                            Next Step →
+                        </button>
+                        <button type="button" class="btn btn-whatsapp" id="submitCurate" style="display: none;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                            Send to Goddy via WhatsApp
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gift Preview Modal -->
+    <div class="modal-overlay" id="previewModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>💌 Gift Card Preview</h3>
+                <button class="modal-close" onclick="closePreview()">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="gift-preview-card">
+                    <p class="message" id="previewMessage">"Your message will appear here..."</p>
+                    <p class="signature">With love, <span id="previewSender">Your Name</span></p>
+                </div>
+                <div style="text-align: center; margin-top: var(--space-lg);">
+                    <button class="btn btn-whatsapp" onclick="submitToWhatsApp()">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        Confirm & Send to WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon" style="background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="var(--velvet-red-dark)">
+                                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+                            </svg>
+                        </div>
+                        <span class="logo-text" style="color: var(--cream);">Valentines<span>WithGoddy</span></span>
+                    </a>
+                    <p>Commissioning memories, not just gifts. Every package is a love letter wrapped in magic.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#boutique">Teddy Boutique</a></li>
+                        <li><a href="#collection">Curated Collection</a></li>
+                        <li><a href="#concierge">Golden Box</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#boutique">Luxury Teddies</a></li>
+                        <li><a href="#collection">Flower Bouquets</a></li>
+                        <li><a href="#collection">Magic Cups</a></li>
+                        <li><a href="#collection">Chocolates</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4>Contact Goddy</h4>
+                    <ul>
+                        <li><a href="https://wa.me/YOUR_PHONE_NUMBER" target="_blank">WhatsApp</a></li>
+                        <li><a href="mailto:hello@valentineswithgoddy.com">Email</a></li>
+                        <li><a href="#">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 ValentinesWithGoddy. Crafted with 💕 by Godknows</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                    </a>
+                    <a href="https://wa.me/YOUR_PHONE_NUMBER" aria-label="WhatsApp">
+                        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="whatsapp-float">
+        <a href="https://wa.me/YOUR_PHONE_NUMBER?text=Hi%20Goddy!%20I%27d%20like%20to%20order%20a%20special%20Valentine%27s%20gift." target="_blank">
+            <svg viewBox="0 0 24 24">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            <span>Chat with Goddy</span>
+        </a>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
