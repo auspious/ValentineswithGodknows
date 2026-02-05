@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+    
+    <!-- Homepage -->
+    <url>
+        <loc>https://www.valentineswithgoddy.co.zw/</loc>
+        <lastmod>2026-02-05</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1.0</priority>
+        <image:image>
+            <image:loc>https://www.valentineswithgoddy.co.zw/images/Logo.png</image:loc>
+            <image:title>ValentinesWithGoddy Logo</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.valentineswithgoddy.co.zw/images/og-image.png</image:loc>
+            <image:title>ValentinesWithGoddy - Luxury Valentine Gifts</image:title>
+        </image:image>
+    </url>
+    
+    <!-- Teddy Boutique Section -->
+    <url>
+        <loc>https://www.valentineswithgoddy.co.zw/#boutique</loc>
+        <lastmod>2026-02-05</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://www.valentineswithgoddy.co.zw/images/teddy-petite.png</image:loc>
+            <image:title>Cherub Companion - Petite Luxury Plush Bear</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.valentineswithgoddy.co.zw/images/teddy-classic.png</image:loc>
+            <image:title>Eternal Embrace - Classic Luxury Plush Bear</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.valentineswithgoddy.co.zw/images/teddy-statement.png</image:loc>
+            <image:title>Royal Devotion - Statement Luxury Plush Bear</image:title>
+        </image:image>
+    </url>
+    
+    <!-- Curated Collection Section -->
+    <url>
+        <loc>https://www.valentineswithgoddy.co.zw/#collection</loc>
+        <lastmod>2026-02-05</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://www.valentineswithgoddy.co.zw/images/bouquet.png</image:loc>
+            <image:title>Eternal Bloom - Luxury Flower Bouquet</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.valentineswithgoddy.co.zw/images/single-rose.png</image:loc>
+            <image:title>Solo Devotion - Single Red Rose</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.valentineswithgoddy.co.zw/images/magic-cup.png</image:loc>
+            <image:title>Revelation Mug - Magic Color-Changing Cup</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.valentineswithgoddy.co.zw/images/chocolates.png</image:loc>
+            <image:title>Golden Indulgence - Artisanal Chocolate Box</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://www.valentineswithgoddy.co.zw/images/valentines-letter.png</image:loc>
+            <image:title>Love Letter - Handcrafted Valentine's Letter</image:title>
+        </image:image>
+    </url>
+    
+    <!-- Golden Box / Concierge Section -->
+    <url>
+        <loc>https://www.valentineswithgoddy.co.zw/#concierge</loc>
+        <lastmod>2026-02-05</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://www.valentineswithgoddy.co.zw/images/golden-box.png</image:loc>
+            <image:title>The Golden Box - Custom Gift Package</image:title>
+        </image:image>
+    </url>
+    
+    <!-- Contact Section -->
+    <url>
+        <loc>https://www.valentineswithgoddy.co.zw/#contact</loc>
+        <lastmod>2026-02-05</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    
+</urlset>

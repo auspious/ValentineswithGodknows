@@ -1,0 +1,28 @@
+# Robots.txt for ValentinesWithGoddy
+# https://www.valentineswithgoddy.co.zw
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://www.valentineswithgoddy.co.zw/sitemap.xml
+
+# Crawl delay (optional, be nice to the server)
+Crawl-delay: 1
+
+# Disallow admin/private directories (if any)
+Disallow: /.git/
+Disallow: /node_modules/
+
+# Allow all major search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yahoo! Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
