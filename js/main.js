@@ -277,15 +277,15 @@ if (elements.previewModal) {
 // WhatsApp Integration
 // ============================================
 function enquireProduct(productName) {
-    const message = `Hi Goddy! 💕
+    const message = `Hi Goddy! \uD83D\uDC95
 
-🌐 *Enquiry via ValentinesWithGoddy Website*
+\uD83C\uDF10 *Enquiry via ValentinesWithGoddy Website*
 
 I'd like to enquire about:
 
-🎁 *${productName}*
+\uD83C\uDF81 *${productName}*
 
-Could you please provide more details and pricing? Thank you! ✨`;
+Could you please provide more details and pricing? Thank you! \u2728`;
 
     openWhatsApp(message);
 }
@@ -307,28 +307,28 @@ function submitToWhatsApp() {
     const moods = selectedMoods.length > 0 ? selectedMoods.join(', ') : 'Not specified';
 
     // Compose WhatsApp message
-    const message = `Hi Goddy! 💕
+    const message = `Hi Goddy! \uD83D\uDC95
 
-🌐 *Enquiry via ValentinesWithGoddy Website*
+\uD83C\uDF10 *Enquiry via ValentinesWithGoddy Website*
 
 I'd like to enquire about a *Golden Box* bespoke gift!
 
-📋 *ENQUIRY DETAILS*
+\uD83D\uDCCB *ENQUIRY DETAILS*
 
-👤 *Recipient:* ${recipientName}
-💑 *Relationship:* ${relationship}
-💰 *Budget:* ${budget}
-🎭 *Mood:* ${moods}
+\uD83D\uDC64 *Recipient:* ${recipientName}
+\uD83D\uDC91 *Relationship:* ${relationship}
+\uD83D\uDCB0 *Budget:* ${budget}
+\uD83C\uADAD *Mood:* ${moods}
 
-📝 *About Them:*
+\uD83D\uDCDD *About Them:*
 ${personality}
 
-💌 *Gift Card Message:*
+\uD83D\uDC8C *Gift Card Message:*
 "${giftMessage}"
 
-✍️ *From:* ${senderName}
+\u270D\uFE0F *From:* ${senderName}
 
-Please help me create something magical! ✨`;
+Please help me create something magical! \u2728`;
 
     openWhatsApp(message);
     closePreview();
@@ -579,21 +579,21 @@ function processCheckout() {
     let itemsList = cart.map(item => `• ${item.name} (Qty: ${item.quantity})`).join('\n');
 
     // Compose WhatsApp message
-    const message = `Hi Goddy! 💕
+    const message = `Hi Goddy! \uD83D\uDC95
 
-🌐 *ORDER via ValentinesWithGoddy Website*
+\uD83C\uDF10 *ORDER via ValentinesWithGoddy Website*
 
-🛒 *CART ITEMS:*
+\uD83D\uDED2 *CART ITEMS:*
 ${itemsList}
 
-👤 *Customer Details:*
+\uD83D\uDC64 *Customer Details:*
 • Name: ${customerName}
 • Phone: ${customerPhone}
 
-✨ *Special Requests/Customization:*
+\u2728 *Special Requests/Customization:*
 ${customRequest}
 
-Please confirm availability and provide pricing. Thank you! 💝`;
+Please confirm availability and provide pricing. Thank you! \uD83D\uDC9D`;
 
     openWhatsApp(message);
 
@@ -640,21 +640,21 @@ function submitLetter() {
     const contactNumber = document.getElementById('letterContact').value || 'Not specified';
 
     // Compose WhatsApp message
-    const message = `Hi Goddy! 💌
+    const message = `Hi Goddy! \uD83D\uDC8C
 
-🌐 *LOVE LETTER ORDER via ValentinesWithGoddy Website*
+\uD83C\uDF10 *LOVE LETTER ORDER via ValentinesWithGoddy Website*
 
-📝 *LETTER DETAILS:*
+\uD83D\uDCDD *LETTER DETAILS:*
 
-✍️ *From:* ${senderName}
-💕 *To:* ${recipientName}
+\u270D\uFE0F *From:* ${senderName}
+\uD83D\uDC95 *To:* ${recipientName}
 
-💌 *Message to be handwritten:*
+\uD83D\uDC8C *Message to be handwritten:*
 "${letterMessage}"
 
-📱 *Contact Number:* ${contactNumber}
+\uD83D\uDCF1 *Contact Number:* ${contactNumber}
 
-Please create a beautiful handwritten Valentine's letter with wax seal! 💝`;
+Please create a beautiful handwritten Valentine's letter with wax seal! \uD83D\uDC9D`;
 
     openWhatsApp(message);
     closeLetterModal();
